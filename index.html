@@ -39,6 +39,26 @@
       {name:'Rosalie',size:'Medium',price:600,img:'https://drive.google.com/thumbnail?id=1NRkV-EuHgtRZ_BBJEhjc-4oN637gME75&sz=w1600'},
       {name:'Azalea',size:'Small',price:600,img:'https://drive.google.com/thumbnail?id=1M9_87sUzkFmkiqMQDpULVeiUvETAWG9Z&sz=w1600'}
     ];
+      // NEW COLLECTION
+  {name:'Valentina',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_VALENTINA&sz=w1600'},
+  {name:'Fleur',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_FLEUR&sz=w1600'},
+  {name:'Serena',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_SERENA&sz=w1600'},
+  {name:'Luna',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_LUNA&sz=w1600'},
+  {name:'Celeste',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_CELESTE&sz=w1600'},
+  {name:'Violette',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_VIOLETTE&sz=w1600'},
+  {name:'Scarlett',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_SCARLETT&sz=w1600'},
+  {name:'Rosaly',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_ROSALY&sz=w1600'},
+  {name:'Noir',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_NOIR&sz=w1600'},
+  {name:'Aurelia',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_AURELIA&sz=w1600'},
+  {name:'Isabella',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_ISABELLA&sz=w1600'},
+  {name:'Camille',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_CAMILLE&sz=w1600'},
+  {name:'Amber',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_AMBER&sz=w1600'},
+  {name:'Colette',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_COLETTE&sz=w1600'},
+  {name:'Giselle',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_GISELLE&sz=w1600'},
+  {name:'Odette',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_ODETTE&sz=w1600'},
+  {name:'Elsa',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_ELSA&sz=w1600'},
+  {name:'Belle',size:'TBA',price:null,img:'https://drive.google.com/thumbnail?id=FILE_ID_BELLE&sz=w1600'}
+];
     let cart=[]; const DEPOSIT=500, EXTRA_DAY_RATE=200; const peso=n=>'₱'+n.toLocaleString('en-PH');
     function draw(size='All'){grid.innerHTML=dresses.filter(d=>size==='All'||d.size===size).map((d,i)=>`<article class="card"><div class="photo"><img loading="lazy" src="${d.img}" alt="${d.name} dress"><span class="tag">SIZE ${d.size.toUpperCase()}</span></div><div class="info"><h3>${d.name}</h3><div class="meta"><span>${d.size}</span><span class="price">${peso(d.price)} / rental</span></div><button class="reserve" onclick="add('${d.name}')">Reserve this dress</button></div></article>`).join('')}
     function add(name){if(!cart.includes(name))cart.push(name); update(); toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)}
